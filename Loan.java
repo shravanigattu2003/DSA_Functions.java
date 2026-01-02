@@ -7,7 +7,7 @@ public class Loan {
         double rate = sc.nextDouble() / 100;
         int months = 12;
 
-        double emi = (loan * rate) / months;
+        double emi = (loan * rate) / months ;
 
         for (int i = 1; i <= months; i++) {
             double interest = loan * rate / 12;
